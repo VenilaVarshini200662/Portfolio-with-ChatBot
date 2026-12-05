@@ -267,30 +267,34 @@
         justify-content: center;
         min-width: 240px;
       }
+      
       .profile-circle {
-        width: min(280px, 65vw);
-        height: min(280px, 65vw);
+        width: 320px;
+        height: 320px;
         border-radius: 50%;
-        background: linear-gradient(145deg, #3f33a0, #1a1238);
+        background: linear-gradient(145deg, #6c63ff, #1a1238);
         box-shadow: 0 0 40px 15px rgba(9, 7, 55, 0.7);
         display: flex;
         align-items: center;
         justify-content: center;
-        border: 3px solid rgba(255, 255, 255, 0.2);
-        overflow: hidden; /* ensures image respects border-radius */
+        border: 3px solid rgba(255, 255, 255, 0.3);
+        overflow: hidden;
         transition: transform 0.5s ease;
       }
+      
       .profile-circle:hover{
         transform: translateY(-15px) scale(1.1);
         box-shadow: 0 0 40px #6c63ff;
         border-color: #b6a9ff;
       }
       .profile-circle img {
-        height: 100%;
         width: 100%;
-        border-radius: 50%;
+        height: 100%;
         object-fit: cover;
+        object-position: center 25%;
+        border-radius: 50%;
       }
+     
       .section-heading {
         font-size: clamp(2rem, 6vw, 3.2rem);
         text-align: center;
@@ -719,7 +723,7 @@
         </div>
         <div class="hero-image reveal">
           <div class="profile-circle">
-            <img src="Venila Varshini M_photo.jpg" alt="Venila Varshini_image" />
+            <img src="Venila Varshini M_photo.png" alt="Venila Varshini_image" />
           </div>
         </div>
       </div>
